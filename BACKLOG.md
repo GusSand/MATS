@@ -18,4 +18,7 @@ Claude's queue. Top = next. Add, reorder, and close freely.
       70 decimal pairs (R4); GPT-2 logit evaluation (R12); appendix SAE/neuron/ACDC sections
 - [x] v2 nnsight / +70pp fixes: both passages removed in the rewrite
 - [ ] Build docs/reports/ (index, RQ page, R13 evidence page) and get it fact-checked
+- [ ] Blog post on the GPU finding (Gus raised it 2026-11-24; not yet chosen where to draft). Material:
+      R13 L40S vs A100 gap, R16 (not position 0), R21 (one-sided ~0.03-logit A100 shift toward "8";
+      ~60% of flips are exact fp16 ties broken to the lower token id). Gus decides go/no-go.
 - [ ] Rebuild arXiv tarball and draft the reply to the reader (Even Heads part)
